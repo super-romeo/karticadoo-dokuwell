@@ -15,6 +15,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="description" content="Za mikro i mala d.o.o. u Srbiji: mesečni upit stanja iz ePorezi, poređenje sa uplatama, objašnjenje zaduženja i kamate i zahtev za preknjiženje.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="variant.css">
 <script src="smoke.js" defer></script>
 <!-- faq-jsonld:start -->
 <script type="application/ld+json">
@@ -73,38 +77,68 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header><div class="wrap">
-  <div class="logo"><a href="index.html" data-ev="click_logo_home">KarticaDOO</a></div>
-  <nav class="top"><a href="#sta" data-ev="click_nav_sta">Šta dobijate</a><a href="price.html" data-ev="click_nav_cena">Cena</a><a href="#primer" data-ev="click_nav_primer">Primer</a><a href="#start" data-ev="click_nav_start">Početak</a></nav>
+<header><div class="shell">
+  <a class="home" href="index.html" data-ev="click_logo_home">KarticaDOO</a>
+  <nav><a href="#sta" data-ev="click_nav_sta">Šta dobijate</a><a href="price.html" data-ev="click_nav_cena">Cena</a><a href="#primer" data-ev="click_nav_primer">Primer</a><a href="#start" data-ev="click_nav_start">Početak</a></nav>
 </div></header>
 
-<div class="wrap">
-  <div class="hero">
-    <h1>Poreska kartica vaše firme — proverena svakog meseca</h1>
-    <p class="sub">Za d.o.o. sa jednim do dvadeset zaposlenih: PDV, akontacije poreza na dobit, porezi i doprinosi na zarade i kamata na jednom mestu, sa objašnjenjem šta je dug, a šta greška.</p>
-    <a class="cta" href="price.html" data-ev="cta_click">Ovo mi treba</a>
-    <p class="cta-note">Usluga u pripremi · Na ovoj stranici se ne prima plaćanje</p>
-  </div>
+<main class="shell">
+  <section class="split">
+    <div class="stack">
+      <p class="meta rise"><span class="dot"></span> Za mikro i mala d.o.o. u Srbiji</p>
+      <h1 class="rise" style="--i:1">Poreska kartica vaše firme&nbsp;<span class="soft">— proverena svakog meseca</span></h1>
+      <p class="rise" style="--i:2">Za d.o.o. sa jednim do dvadeset zaposlenih: PDV, akontacije poreza na dobit, porezi i doprinosi na zarade i kamata na jednom mestu, sa objašnjenjem šta je dug, a šta greška.</p>
+      <a class="button rise" style="--i:3" href="price.html" data-ev="cta_click">Ovo mi treba</a>
+      <p class="meta rise" style="--i:4">Usluga u pripremi · Na ovoj stranici se ne prima plaćanje</p>
+    </div>
+    <figure class="window rise" style="--i:2"><svg aria-hidden="true" focusable="false" class="shot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><rect x="80" y="80" width="1040" height="640" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="160" font-size="40" font-weight="600" fill="#0a1524">Poreska kartica</text><line x1="120" y1="200" x2="1080" y2="200" stroke="#dde2ea" stroke-width="3" /><rect x="120" y="250" width="44" height="44" rx="8" fill="#dfe8f7" /><text x="184" y="282" font-size="32" fill="#0a1524">Upit stanja</text><rect x="120" y="340" width="44" height="44" rx="8" fill="#dde2ea" /><rect x="184" y="350" width="300" height="24" rx="12" fill="#dde2ea" /><rect x="120" y="430" width="44" height="44" rx="8" fill="#12397a" /><text x="184" y="462" font-size="32" fill="#0a1524">Kamata</text><rect x="120" y="520" width="44" height="44" rx="8" fill="#dfe8f7" /><rect x="184" y="530" width="240" height="24" rx="12" fill="#b9c3d2" /><rect x="680" y="250" width="390" height="420" rx="20" fill="#dfe8f7" /><text x="710" y="310" font-size="32" font-weight="600" fill="#0a1524">svakog meseca</text><rect x="720" y="500" width="56" height="140" rx="8" fill="#ffffff" /><rect x="800" y="440" width="56" height="200" rx="8" fill="#ffffff" /><rect x="880" y="380" width="56" height="260" rx="8" fill="#12397a" /><rect x="960" y="470" width="56" height="170" rx="8" fill="#b9c3d2" /></svg></figure>
+    <dl class="facts">
+      <div><dt>Koga</dt><dd>Za mikro i mala</dd></div>
+      <div><dt>Kartica</dt><dd>Proverava poresku karticu</dd></div>
+      <div><dt>Mesečno</dt><dd>Sintetika i analitika iz ePorezi</dd></div>
+      <div><dt>Pripremi</dt><dd>Usluga je u pripremi</dd></div>
+    </dl>
+  </section>
 
   <section id="sta" data-view="features_view">
-    <h2>Šta dobijate</h2>
-    <div class="grid">
-      <div class="card"><b>Upit stanja</b><span>Sintetika i analitika iz ePorezi, svakog meseca.</span><br><a class="btn" href="price.html" data-ev="feature_upit">Ovo mi treba</a></div>
-      <div class="card"><b>Poređenje sa bankom</b><span>Svaka uplata sa izvoda upoređena sa zaduženjem.</span><br><a class="btn" href="price.html" data-ev="feature_poredjenje">Ovo mi treba</a></div>
-      <div class="card"><b>Kamata</b><span>Odakle je kamata i da li je opravdana.</span><br><a class="btn" href="price.html" data-ev="feature_kamata">Ovo mi treba</a></div>
-      <div class="card"><b>Preknjiženje</b><span>Nacrt zahteva kada je uplata otišla na pogrešan račun.</span><br><a class="btn" href="price.html" data-ev="feature_preknjizenje">Ovo mi treba</a></div>
+    <div class="stack"><h2>Šta dobijate</h2></div>
+    <div class="bento">
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="150" y="70" width="500" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="190" y="140" font-size="36" font-weight="600" fill="#0a1524">Upit stanja</text><rect x="190" y="190" width="340" height="20" rx="8" fill="#dde2ea" /><rect x="190" y="230" width="260" height="20" rx="8" fill="#b9c3d2" /><rect x="190" y="270" width="380" height="20" rx="8" fill="#dde2ea" /><rect x="190" y="310" width="220" height="20" rx="8" fill="#dde2ea" /><circle cx="560" cy="430" r="46" fill="#dfe8f7" /><polyline points="534,430 552,450 590,408" fill="none" stroke="#12397a" stroke-width="6" /></svg></div>
+        <h3>Upit stanja</h3><p>Sintetika i analitika iz ePorezi, svakog meseca.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_upit">Ovo mi treba</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="60" y="90" width="250" height="400" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="490" y="90" width="250" height="400" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="84" y="150" font-size="30" font-weight="600" fill="#0a1524">Poređenje</text><rect x="84" y="200" width="180" height="18" rx="8" fill="#dde2ea" /><rect x="84" y="244" width="150" height="18" rx="8" fill="#b9c3d2" /><rect x="84" y="288" width="190" height="18" rx="8" fill="#dde2ea" /><rect x="514" y="200" width="180" height="18" rx="8" fill="#dde2ea" /><rect x="514" y="244" width="140" height="18" rx="8" fill="#12397a" /><rect x="514" y="288" width="170" height="18" rx="8" fill="#b9c3d2" /><line x1="330" y1="270" x2="460" y2="270" stroke="#12397a" stroke-width="4" /><polygon points="460,258 488,270 460,282" fill="#12397a" /></svg></div>
+        <h3>Poređenje sa bankom</h3><p>Svaka uplata sa izvoda upoređena sa zaduženjem.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_poredjenje">Ovo mi treba</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="90" y="80" width="620" height="440" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="130" y="150" font-size="36" font-weight="600" fill="#0a1524">Kamata</text><rect x="130" y="200" width="520" height="48" rx="12" fill="#eef2f7" /><rect x="130" y="268" width="520" height="48" rx="12" fill="#dfe8f7" /><rect x="130" y="336" width="520" height="48" rx="12" fill="#12397a" /><rect x="130" y="404" width="520" height="48" rx="12" fill="#eef2f7" /><polygon points="156,348 156,416 200,382" fill="#ffffff" /></svg></div>
+        <h3>Kamata</h3><p>Odakle je kamata i da li je opravdana.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_kamata">Ovo mi treba</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="70" y="110" width="250" height="360" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="480" y="110" width="250" height="360" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="90" y="168" font-size="30" font-weight="600" fill="#0a1524">Preknjiženje</text><rect x="96" y="210" width="180" height="16" rx="8" fill="#dde2ea" /><rect x="96" y="250" width="140" height="16" rx="8" fill="#b9c3d2" /><rect x="96" y="290" width="190" height="16" rx="8" fill="#dde2ea" /><rect x="506" y="210" width="170" height="16" rx="8" fill="#dfe8f7" /><rect x="506" y="250" width="190" height="16" rx="8" fill="#dde2ea" /><rect x="506" y="290" width="120" height="16" rx="8" fill="#12397a" /><line x1="340" y1="280" x2="450" y2="280" stroke="#12397a" stroke-width="4" /><polygon points="450,268 478,280 450,292" fill="#12397a" /></svg></div>
+        <h3>Preknjiženje</h3><p>Nacrt zahteva kada je uplata otišla na pogrešan račun.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_preknjizenje">Ovo mi treba</a>
+      </article>
     </div>
   </section>
 
-  <section id="primer" data-view="example_view">
-    <h2>Primer (izmišljeni podaci)</h2>
-    <p class="fine">D.o.o. sa pet zaposlenih plaća PDV, akontaciju poreza na dobit i doprinose na zarade. U upitu stanja pojavi se dug za doprinose i kamata, a na računu PDV-a preplata. Poređenje sa izvodom pokaže da je jedna uplata otišla sa pogrešnim modelom. Pripremljen je nacrt zahteva za preknjiženje, a dug i kamata nestaju posle rešenja Poreske uprave.</p>
-    <a class="cta" href="price.html" data-ev="click_cta_after_example">Izaberite paket</a>
+  <section id="primer" data-view="example_view" class="split flip">
+    <div class="stack">
+      <h2>Primer</h2>
+      <p>D.o.o. sa pet zaposlenih plaća PDV, akontaciju poreza na dobit i doprinose na zarade. U upitu stanja pojavi se dug za doprinose i kamata, a na računu PDV-a preplata. Poređenje sa izvodom pokaže da je jedna uplata otišla sa pogrešnim modelom. Pripremljen je nacrt zahteva za preknjiženje, a dug i kamata nestaju posle rešenja Poreske uprave.</p>
+    <a class="button" href="price.html" data-ev="click_cta_after_example">Izaberite paket</a>
+    </div>
+<svg aria-hidden="true" focusable="false" class="shot reveal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><line x1="240" y1="150" x2="960" y2="150" stroke="#dde2ea" stroke-width="6" /><circle cx="240" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><circle cx="600" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><circle cx="960" cy="150" r="22" fill="#12397a" /><text x="240" y="230" font-size="32" font-weight="600" fill="#0a1524" text-anchor="middle">Upit stanja</text><text x="600" y="230" font-size="32" font-weight="600" fill="#0a1524" text-anchor="middle">Poređenje</text><text x="960" y="230" font-size="32" font-weight="600" fill="#0a1524" text-anchor="middle">Kamata</text><rect x="140" y="320" width="920" height="380" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="190" y="400" font-size="36" font-weight="600" fill="#0a1524">nacrt zahteva</text><rect x="190" y="450" width="520" height="22" rx="8" fill="#dde2ea" /><rect x="190" y="500" width="400" height="22" rx="8" fill="#b9c3d2" /><rect x="190" y="550" width="460" height="22" rx="8" fill="#dde2ea" /><text x="190" y="640" font-size="32" fill="#566174">preknjiženje</text></svg>
   </section>
 <!-- seo-tekst:start -->
-  <section id="opis">
-    <h2>Kako radi</h2>
-    <p>Mala d.o.o. u Srbiji svakog meseca plaćaju više vrsta obaveza: PDV, akontacije poreza na dobit, porez i doprinose na zarade. Svaka uplata ide na svoj račun sa svojim modelom i pozivom na broj, a jedna pogrešna cifra znači da novac stoji na pogrešnom mestu.</p>
+  <section id="opis" class="split flip">
+    <div class="stack"><h2>Kako radi</h2></div>
+    <div class="stack">
+      <p>Mala d.o.o. u Srbiji svakog meseca plaćaju više vrsta obaveza: PDV, akontacije poreza na dobit, porez i doprinose na zarade. Svaka uplata ide na svoj račun sa svojim modelom i pozivom na broj, a jedna pogrešna cifra znači da novac stoji na pogrešnom mestu.</p>
     <p>Poreska uprava tada vidi dug na jednom računu i preplatu na drugom. Na dug teče kamata, a od decembra 2022. zahtev za preknjiženje podnet posle opomene ne zaustavlja prinudnu naplatu.</p>
     <p>Upit stanja u ePorezi je besplatan i stiže kao PDF, ali ga neko mora pročitati, uporediti sa izvodom iz banke i objasniti svako zaduženje. U mnogim firmama to se radi tek kada stigne opomena.</p>
     <p>Usluga to radi svakog meseca. Preuzimamo sintetiku i analitiku upita stanja za vašu firmu i upoređujemo svaku stavku sa uplatama sa izvoda i sa obračunima koje je pripremio vaš knjigovođa.</p>
@@ -117,31 +151,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Sve što je provereno ostaje sačuvano: upiti stanja po mesecima, izvodi, objašnjenja i poslati zahtevi. Kada knjigovođa ili inspektor pita šta se desilo sa nekom uplatom pre pola godine, odgovor je na jednom mestu, sa datumom i iznosom.</p>
     <p>Za početak je dovoljno nekoliko minuta: PIB firme, ovlašćenje za upit stanja i izvodi za prethodni mesec. Prvi izveštaj obuhvata i stare razlike, ako ih ima.</p>
     <p>Usluga je namenjena mikro i malim d.o.o. u Srbiji. Ona je u pripremi: prvo proveravamo da li je firmama potrebna. Za prijave, uplate i zahteve Poreskoj upravi odgovorna je firma.</p>
+    </div>
   </section>
   <section id="faq">
-    <h2>Pitanja i odgovori</h2>
-    <h3>Za koga je usluga?</h3>
-    <p>Za mikro i mala d.o.o. u Srbiji, u sistemu PDV-a i van njega.</p>
-    <h3>Da li zamenjuje knjigovođu?</h3>
-    <p>Ne. Knjigovođa obračunava i prijavljuje, a usluga proverava poresku karticu.</p>
-    <h3>Da li pripremate zahtev za preknjiženje?</h3>
-    <p>Da, nacrt sa iznosima, računima i datumima uplata. Potpisujete ga vi.</p>
-    <h3>Koliko često?</h3>
-    <p>Jednom mesečno, a pre roka za plaćanje i češće ako želite.</p>
-    <h3>Mogu li već da je koristim?</h3>
-    <p>Još ne. Usluga je u pripremi i proveravamo da li je firmama potrebna.</p>
+    <div class="stack"><h2>Pitanja i odgovori</h2></div>
+    <div class="rows">
+      <div class="split flip"><h3>Za koga je usluga?</h3><p>Za mikro i mala d.o.o. u Srbiji, u sistemu PDV-a i van njega.</p></div>
+      <div class="split flip"><h3>Da li zamenjuje knjigovođu?</h3><p>Ne. Knjigovođa obračunava i prijavljuje, a usluga proverava poresku karticu.</p></div>
+      <div class="split flip"><h3>Da li pripremate zahtev za preknjiženje?</h3><p>Da, nacrt sa iznosima, računima i datumima uplata. Potpisujete ga vi.</p></div>
+      <div class="split flip"><h3>Koliko često?</h3><p>Jednom mesečno, a pre roka za plaćanje i češće ako želite.</p></div>
+      <div class="split flip"><h3>Mogu li već da je koristim?</h3><p>Još ne. Usluga je u pripremi i proveravamo da li je firmama potrebna.</p></div>
+    </div>
   </section>
 <!-- seo-tekst:end -->
-  <section id="start" data-view="start_view">
-    <h2>Prijavite svoju firmu</h2>
-    <p><label>Broj zaposlenih<br><select data-ev-focus="form_start" style="margin-top:6px;padding:8px;font-size:16px"><option value="">— izaberite —</option><option>Bez zaposlenih</option><option>1–5</option><option>6–20</option><option>Više od 20</option></select></label></p>
-    <a class="cta" href="price.html" data-ev="form_submit_click">Počnite</a>
+  <section id="start" data-view="start_view" class="split">
+    <div class="stack">
+      <h2>Prijavite svoju firmu</h2>
+    </div>
+    <div class="tile stack">
+      <label>Broj zaposlenih<select data-ev-focus="form_start"><option value="">— izaberite —</option><option>Bez zaposlenih</option><option>1–5</option><option>6–20</option><option>Više od 20</option></select></label>
+      <a class="button" href="price.html" data-ev="form_submit_click">Počnite</a>
+    </div>
   </section>
-</div>
+</main>
 
-<footer><div class="wrap">
+<footer><div class="shell">
+  <p><b>KarticaDOO</b></p>
   <p><a href="privacy.html" data-ev="click_legal_privacy">Politika privatnosti</a></p>
-  <p class="muted">Kontrola poreske kartice vaše firme. Za prijave, uplate i zahteve Poreskoj upravi odgovorna je firma.</p>
+  <p>Kontrola poreske kartice vaše firme. Za prijave, uplate i zahteve Poreskoj upravi odgovorna je firma.</p>
 </div></footer>
 
 </body>
